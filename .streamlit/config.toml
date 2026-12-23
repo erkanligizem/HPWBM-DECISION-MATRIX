@@ -1,1 +1,11 @@
+Create config.toml
+[theme]
+base = "light"
+primaryColor = "#c8202f"
+backgroundColor = "#efece6"
+secondaryBackgroundColor = "#f8f6f1"
+textColor = "#1b3a6b"
+font = "sans serif"
 
+[server]
+maxUploadSize = 20
